@@ -58,7 +58,6 @@ local.properties
 ######################
 # Visual Studio Code
 ######################
-.vscode/
 
 ######################
 # Maven
@@ -136,3 +135,4 @@ Desktop.ini
 ######################
 .eslintcache
 /.apt_generated/
+config.bat
