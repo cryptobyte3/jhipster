@@ -11,10 +11,10 @@
     "webdriver:update": "webdriver-manager update",
     "move": "mkdir dist && mv src/*.d.ts dist && mv src/*.js dist && mv src/*.map dist",
     "rm-spec": "rm -f dist/*.spec.*",
-    "start": "tsc && concurrently \"tsc -w\" \"lite-server\" ",
+    "start": "node init && tsc && concurrently \"tsc -w\" \"lite-server\" ",
     "tsc": "tsc",
     "tsc:w": "tsc -w",
-    "build": "rm -rf dist/ && npm run lint && npm run tsc && npm run move && npm run rm-spec"
+    "build": "node init && rm -rf dist/ && npm run lint && npm run tsc && npm run move && npm run rm-spec"
   },
   "keywords": [
     "Angular",
